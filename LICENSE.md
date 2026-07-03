@@ -1,4 +1,4 @@
-# 
+# Premium okx trading bot workflow for Mac OS | Elite okx trading bot workflow for PC Windows. Featuring centralized exchange api and dex liquidity pools — optimized for maximum performance.
 
 
 
